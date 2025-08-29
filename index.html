@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quotes Genator</title>
+</head>
+
+<body>
+    <style>
+        .container {
+            margin: 20px 160px;
+            border: 2px solid black;
+            border-radius: 5px;
+            text-align: center;
+            align-items: center;
+            align-content: center;
+            padding-bottom: 20px;
+        }
+
+        .button {
+            padding: 10px 10px;
+            cursor: pointer;
+        }
+
+        .div {
+            padding: 20px 20px;
+        }
+
+        body {
+            font-family: 'Times New Roman', Times, serif;
+        }
+    </style>
+    <script>
+        let container = document.createElement("div");
+        container.className = "container"
+
+        let h1 = document.createElement("h1");
+        h1.className = "mainHeading";
+        h1.innerHTML = "Random Quote (Offline)"
+
+        container.appendChild(h1);
+        document.body.append(container);
+
+        let div = document.createElement("div");
+        div.className = "div"
+        div.innerHTML = "Click the button below to get a code ⬇"
+        container.appendChild(div);
+
+        let button = document.createElement("button");
+        button.className = "button"
+        button.innerHTML = "<b>Get a random Qoute</b>"
+        container.appendChild(button);
+
+        function load() {
+            setTimeout(() => {
+                div.textContent = "Loading..."
+            }, gettimerandom);
+        }
+
+        const quotes = [
+            { content1: "Success is not final, failure is not fatal: It is the courage to continue that counts.", author: "Winston Churchill" },
+            { content2: "Life is what happens when you're busy making other plans.", author: "John Lennon" },
+            { content3: "Do what you can with what you have, where you are.", author: "Theodore Roosevelt" },
+            { content4: "It always seems impossible until it’s done.", author: "Nelson Mandela" }
+        ];
+
+        function gettimerandom() {
+            const result = Math.floor(Math.random() * 10);
+        }
+
+        function getrandom() {
+            const result = Math.floor(Math.random() * 4);
+            return result;
+        }
+
+        button.addEventListener("click", () => {
+            let click = async("function") => {
+                await load;
+                div.textContent = Content + result;
+            }
+        });
+
+    </script>
+</body>
+
+</html>
